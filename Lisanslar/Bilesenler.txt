@@ -1,0 +1,5 @@
+﻿Python: Python-LICENSE.txt
+Paket lisansları: .runtime/Lib/site-packages/*dist-info/licenses ve vendor klasörü.
+Microsoft Visual C++ app-local runtime: https://learn.microsoft.com/en-us/cpp/windows/deployment-in-visual-cpp
+Konuşma tespiti: faster-whisper ile gelen Silero VAD v6 modeli, .runtime/Lib/site-packages/faster_whisper/assets/silero_vad_v6.onnx.
+

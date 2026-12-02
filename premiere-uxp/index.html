@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="panel.js"></script>
+</head>
+<body>
+  <header><h1>Ses Pusula</h1></header>
+  <main>
+    <label for="audio">Mikrofon kanalı</label>
+    <select id="audio"></select>
+    <button id="cut" uxp-variant="cta">Jump Cut uygula</button>
+    <section class="feedback" aria-label="İşlem durumu">
+      <div id="progress" hidden>
+        <div class="progress-heading"><span id="stage"></span><span id="elapsed"></span></div>
+        <div id="progress-track" aria-hidden="true"><div id="progress-fill"></div></div>
+        <div id="activity"></div>
+      </div>
+      <p id="status" role="status"></p>
+    </section>
+    <footer>
+      <button id="refresh">Sekansı yenile</button>
+      <button id="connect">Motor klasörünü değiştir</button>
+    </footer>
+  </main>
+</body>
+</html>

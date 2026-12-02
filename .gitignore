@@ -159,9 +159,6 @@ ENV/
 env.bak/
 venv.bak/
 
-# Conda environments
-conda-meta/
-
 # Spyder project settings
 .spyderproject
 .spyproject
@@ -221,3 +218,63 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SesPusula local runtime, models and private work
+.state/
+.runtime/
+.models/
+vendor/
+gpt.md
+AGENTS.md
+Dogrulama/
+SHA256SUMS.json
+*.exe
+*.dll
+*.zip
+*.7z
+*.wav
+*.mp3
+*.mp4
+*.mkv
+*.mov
+*.srt
+.env.*
+!.env.example
+# Local credentials and machine settings
+.codex/
+.agents/
+.aws/
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+client_secret*.json
+secrets.json
+
+# Private CapCut project data and generated reports
+draft_content.json
+draft_info.json
+draft_meta_info.json
+root_meta_info.json
+sessizlik_raporu.json
+KURULUM-HATASI.txt
+
+# Local build outputs and dependency bundles
+.build/
+wheelhouse/
+Dagitim/
+*.app/
+*.dmg
+*.whl
+*.bak
+
+# Additional recordings
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.webm
+*.avi
+/premiere-jobs/

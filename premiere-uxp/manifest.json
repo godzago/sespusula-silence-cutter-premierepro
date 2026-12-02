@@ -1,0 +1,23 @@
+{
+  "manifestVersion": 5,
+  "id": "com.sespusula.premiere.captions",
+  "name": "Ses Pusula",
+  "version": "0.3.5",
+  "main": "index.html",
+  "host": {
+    "app": "premierepro",
+    "minVersion": "25.6.0"
+  },
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "captions",
+      "label": {
+        "default": "Ses Pusula"
+      }
+    }
+  ],
+  "requiredPermissions": {
+    "localFileSystem": "fullAccess"
+  }
+}

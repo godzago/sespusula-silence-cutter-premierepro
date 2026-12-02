@@ -1,0 +1,20 @@
+body { margin: 0; padding: 22px; background: #18191c; color: #f1eee9; font: 14px Arial, sans-serif; }
+header { padding-bottom: 15px; border-bottom: 1px solid #41434a; margin-bottom: 20px; }
+h1 { margin: 0; font: 32px Georgia, serif; color: #f5f0e8; }
+label { display: block; color: #e3ded6; font-weight: bold; margin-bottom: 7px; }
+select, button { display: block; width: 100%; }
+#cut { margin: 12px 0 18px; }
+.feedback { padding: 12px; background: #22242a; border: 1px solid #393c45; border-radius: 5px; }
+#progress[hidden] { display: none; }
+.progress-heading { display: flex; justify-content: space-between; color: #f1eee9; font-weight: bold; }
+#elapsed { color: #c8cbd4; margin-left: 8px; }
+#progress-track { height: 6px; margin: 10px 0 8px; border-radius: 3px; background: #414552; }
+#progress-fill { width: 0; height: 6px; border-radius: 3px; background: #8bb6ff; }
+#progress-track.failed #progress-fill { background: #f4ad79; }
+#activity { color: #bfc4cf; font-size: 12px; }
+#status { margin: 0; color: #ebe6df; line-height: 1.5; white-space: pre-wrap; }
+#progress:not([hidden]) + #status { margin-top: 8px; }
+#status.ready { color: #a8efc6; }
+#status.error { color: #ffd3a1; }
+footer { margin-top: 15px; }
+footer button { margin-bottom: 6px; }
